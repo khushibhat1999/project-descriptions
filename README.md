@@ -1,5 +1,3 @@
-# Project Descriptions:
-
 # Projects
 
 A collection of data science, machine learning, and artificial intelligence projects focused on building practical, data-driven solutions. These projects explore applications of predictive modeling, natural language processing, generative AI, recommendation systems, financial analytics, and MLOps.
